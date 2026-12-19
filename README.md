@@ -1,5 +1,6 @@
-# SQL-AdventureWorks-Practice
 <div align="center">
+# SQL-AdventureWorks-Practice
+</div>
 
 ## 📑 Table of Contents
 
